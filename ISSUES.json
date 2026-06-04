@@ -1,4 +1,8 @@
 {
   "i": "ISSUES",
-  "o": "...project-name..."
+  "o": "try-gh-repo-pages-switch-public-private-public",
+  "steps": { "0": "@:TODO In order",
+    "init repo": { "0": "@:DONE Init public repo (with #template-gh)" },
+    "init pages": { "0": "@:TODO Init Pages for repo => create-pages.sh" }
+  }
 }
